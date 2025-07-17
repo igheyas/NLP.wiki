@@ -1,1 +1,2 @@
 - [Cosine Similarity](https://github.com/igheyas/NLP/wiki/Cosine-Similarity)
+- t-SNE(https://github.com/igheyas/NLP/wiki/t%E2%80%90SNE)
