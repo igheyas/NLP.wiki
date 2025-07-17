@@ -1,1 +1,1 @@
-Welcome to the NLP wiki!
+- [Cosine Similarity](https://github.com/igheyas/NLP/wiki/Cosine-Similarity)
